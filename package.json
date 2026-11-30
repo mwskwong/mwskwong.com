@@ -36,8 +36,8 @@
     "postcss-load-config": "^6.0.1",
     "schema-dts": "^2.1.0",
     "tailwindcss": "^4.3.5",
-    "tsrs": "^7.1.0-beta.tsrs5",
+    "tsrs": "^7.1.0-beta.tsrs6",
     "typescript": "^7.0.2",
-    "ultracite": "^8.3.1"
+    "ultracite": "^8.3.2"
   }
 }
