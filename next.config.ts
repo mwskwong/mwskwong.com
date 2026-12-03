@@ -20,7 +20,6 @@ const nextConfig: NextConfig = {
   experimental: {
     turbopackRustReactCompiler: true,
     typedEnv: true,
-    imgOptSafeMode: true,
   },
 };
 
