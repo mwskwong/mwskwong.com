@@ -15,8 +15,8 @@
   },
   "dependencies": {
     "@gravity-ui/icons": "^2.24.1",
-    "@heroui/react": "^3.2.8",
-    "@heroui/styles": "^3.2.8",
+    "@heroui/react": "^3.2.9",
+    "@heroui/styles": "^3.2.9",
     "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.1.1",
     "clsx": "^2.1.1",
@@ -36,7 +36,7 @@
     "postcss-load-config": "^6.0.1",
     "schema-dts": "^2.1.0",
     "tailwindcss": "^4.3.5",
-    "tsrs": "^7.1.0-rc.1",
+    "tsrs": "^7.1.0-rc.2",
     "typescript": "^7.0.2",
     "ultracite": "^8.3.2"
   }
