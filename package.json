@@ -14,7 +14,7 @@
     "upgrade": "npm update && npm run typegen && npm run fix"
   },
   "dependencies": {
-    "@gravity-ui/icons": "^2.24.1",
+    "@gravity-ui/icons": "^2.25.0",
     "@heroui/react": "^3.2.9",
     "@heroui/styles": "^3.2.9",
     "@vercel/analytics": "^2.0.1",
@@ -38,6 +38,6 @@
     "tailwindcss": "^4.3.5",
     "tsrs": "^7.1.0",
     "typescript": "^7.1.2",
-    "ultracite": "^8.4.0"
+    "ultracite": "^8.4.2"
   }
 }
